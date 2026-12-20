@@ -1,0 +1,15 @@
+# Public website only. Paid installers stay behind Stripe checkout.
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.exe
+*.msi
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.AppImage
+*.whl
+
+.DS_Store
