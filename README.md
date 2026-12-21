@@ -25,7 +25,17 @@ The page appends `client_reference_id` so Stripe records which installer the buy
 
 Those ids live in `clientReferenceIds` in `config.js`. If the Payment Link already has a query string, the page adds `client_reference_id` with `&` instead of a second `?`.
 
-Plan shown on the Download & Access cards: **JpSecureNet Academy All Access — $9.90/month**. It includes ARTEX Wi-Fi Defense for Windows, macOS, and Linux. Buyers can cancel anytime. After payment, Stripe redirects them to https://jpsecurenet.ai/membership.
+Plan shown on the Download & Access cards: **JpSecureNet Academy All Access — $9.90/month**. It includes ARTEX Wi-Fi Defense for Windows, macOS, and Linux, and the five JpSecureNet AI Academies. Buyers can cancel anytime. After payment, Stripe redirects them to https://jpsecurenet.ai/.
+
+The Capabilities & Architecture article describes the local loop: Ollama models `deepseek-r1:32b` and `glm-4.7-flash`, ARTEX read-only defensive agents, no cloud telemetry, 15-minute / 5-minute / 1-minute monitoring, the dashboard at `http://127.0.0.1:8792`, HIGH or CRITICAL alerts, and reversible temporary host blocking.
+
+JpSecureNet AI Academies linked from the page:
+
+- [AI Practice Academy](https://practice.jpsecurenet.ai/) — Bring AI into your world.
+- [AI Frontier Academy](https://frontier.jpsecurenet.ai/) — Understand what's under the hood.
+- [AI Data Engineering (DataForge Academy)](https://data.jpsecurenet.ai/) — From data to intelligent systems.
+- [AI Security Academy](https://security.jpsecurenet.ai/) — Secure AI. Use AI to defend.
+- [AI-In-Business Academy](https://jpsecurenet.ai/) — Run your business with AI.
 
 ## Deploy
 
