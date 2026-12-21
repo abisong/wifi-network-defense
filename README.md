@@ -2,7 +2,7 @@
 
 Public product site for **ARTEX Wi-Fi Defense** by [JpSecureNet AI](https://jpsecurenet.ai).
 
-**Live site:** https://abisong.github.io/wifi-network-defense/
+**Live site:** https://defense.jpsecurenet.ai/
 
 This repository is the website only. Installer scripts, `.zip` archives, and `.tar.gz` packages do not belong here. Buyers sign in and complete Stripe checkout to unlock a download.
 
@@ -43,7 +43,7 @@ JpSecureNet AI Academies linked from the page:
 
 One-time setup in the GitHub repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-The workflow publishes `index.html`, `styles.css`, `config.js`, and `favicon.svg` only.
+The workflow publishes `index.html`, `styles.css`, `config.js`, `favicon.svg`, and `CNAME`. It does not publish installer archives. `CNAME` contains `defense.jpsecurenet.ai`, so each Actions deploy keeps the custom domain.
 
 ## Preview locally
 

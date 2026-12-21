@@ -30,10 +30,12 @@ jobs:
         uses: actions/configure-pages@v5
 
       # Publish the website only. Installer archives must never ship from this repo.
+      # CNAME must be in the artifact or deploy-pages drops the custom domain.
       - name: Assemble public site
         run: |
           mkdir -p _site
-          cp index.html styles.css config.js favicon.svg _site/
+          cp index.html styles.css config.js favicon.svg CNAME _site/
+          test "$(tr -d '[:space:]' < _site/CNAME)" = "defense.jpsecurenet.ai"
           touch _site/.nojekyll
 
       - name: Upload artifact
