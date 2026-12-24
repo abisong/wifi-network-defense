@@ -99,6 +99,10 @@ a:hover {
   border: 0;
 }
 
+.nowrap {
+  white-space: nowrap;
+}
+
 .skip-link {
   position: absolute;
   left: 16px;
@@ -616,8 +620,9 @@ section {
 }
 
 .cap-card:nth-child(4),
-.cap-card:nth-child(5) {
-  grid-column: span 3;
+.cap-card:nth-child(5),
+.cap-card:nth-child(6) {
+  grid-column: span 2;
 }
 
 .icon-badge {
@@ -977,10 +982,51 @@ code {
   overflow-wrap: break-word;
 }
 
+#safeguards,
 #architecture,
 #academies {
   background: linear-gradient(180deg, rgba(12, 28, 48, 0.72), rgba(7, 17, 31, 0.15));
   border-block: 1px solid var(--line);
+}
+
+.safeguard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.safeguard-card h3 {
+  font-size: 1.18rem;
+}
+
+.safeguard-card p {
+  margin: 0;
+}
+
+.legal-notice {
+  margin-top: 18px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(240, 180, 41, 0.42);
+  background: rgba(240, 180, 41, 0.08);
+  color: var(--ink);
+}
+
+.legal-kicker {
+  margin: 0 0 0.45rem;
+  color: var(--warn);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.legal-notice p:last-child {
+  margin: 0;
+}
+
+.legal-notice strong {
+  color: var(--warn);
 }
 
 .article-toc {
@@ -1195,6 +1241,7 @@ code {
   .download-grid,
   .steps,
   .cap-grid,
+  .safeguard-grid,
   .academy-grid,
   .article-layout {
     grid-template-columns: 1fr;
@@ -1203,6 +1250,7 @@ code {
   .cap-card,
   .cap-card:nth-child(4),
   .cap-card:nth-child(5),
+  .cap-card:nth-child(6),
   .academy-card,
   .academy-card:nth-child(4),
   .academy-card:nth-child(5) {
@@ -1214,7 +1262,7 @@ code {
   }
 }
 
-@media (max-width: 990px) {
+@media (max-width: 1080px) {
   .header-cta,
   .primary-nav {
     display: none;
